@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #222;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #e63946, #f1a208);
+    padding: 1rem 2rem;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.cabecalho .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cabecalho .logo img {
+    width: 60px;
+    height: 60px;
+}
+
+.busca {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin: 0 1rem;
+}
+
+.busca input {
+    width: 100%;
+    max-width: 300px;
+    padding: 0.5rem;
+    border: 2px solid #f1a208;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+}
+
+.busca button {
+    background: #e63946;
+    border: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.busca button:hover {
+    background: #1d3557;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: #1d3557;
+}
+
+
+.contato {
+    padding: 3rem 2rem;
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.contato h2 {
+    font-size: 2rem;
+    color: #e63946;
+    margin-bottom: 1rem;
+}
+
+.contato p {
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+    color: #1d3557;
+}
+
+
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    background: #f1faee;
+    padding: 2rem;
+    border: 2px solid #f1a208;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: left;
+    max-width: 700px;
+    margin: auto;
+}
+
+.form-contato label {
+    font-weight: bold;
+    color: #1d3557;
+}
+
+.form-contato input,
+.form-contato textarea {
+    padding: 0.8rem;
+    border: 2px solid #f1a208;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+    width: 100%;
+}
+
+.form-contato input:focus,
+.form-contato textarea:focus {
+    border: 2px solid #e63946;
+    box-shadow: 0 0 5px rgba(230, 57, 70, 0.5);
+}
+
+.form-contato button {
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: fit-content;
+}
+
+.form-contato button:hover {
+    background: #f1a208;
+    color: #1d3557;
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+    background: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+
+@media (max-width: 550px) {
+    .menu ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .busca {
+        width: 100%;
+        margin: 1rem 0;
+    }
+
+    .busca input {
+        max-width: 70%;
+    }
+
+    .form-contato {
+        padding: 1.5rem;
+    }
+
+    .form-contato button {
+        width: 100%;
+        text-align: center;
+    }
+}

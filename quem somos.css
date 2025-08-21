@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #e63946, #f1a208);
+    padding: 1rem 2rem;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.cabecalho .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cabecalho .logo img {
+    width: 60px;
+    height: 60px;
+}
+
+.cabecalho h1 {
+    font-size: 1.8rem;
+}
+
+
+.busca {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin: 0 1rem;
+}
+
+.busca input {
+    width: 100%;
+    max-width: 300px;
+    padding: 0.5rem;
+    border: 2px solid #f1a208;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+}
+
+.busca button {
+    background: #e63946;
+    border: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.busca button:hover {
+    background: #1d3557;
+}
+
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: #1d3557;
+}
+
+
+.sobre {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.sobre h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #e63946;
+}
+
+.sobre-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.sobre-texto {
+    max-width: 600px;
+    text-align: justify;
+    font-size: 1.1rem;
+}
+
+.sobre-texto p {
+    margin-bottom: 1rem;
+}
+
+.sobre-imagem img {
+    max-width: 400px;
+    border-radius: 12px;
+    border: 2px solid #f1a208;
+}
+
+
+.rodape {
+    background: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+
+
+@media (max-width: 550px) {
+    .menu ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .busca {
+        width: 100%;
+        margin: 1rem 0;
+    }
+
+    .busca input {
+        max-width: 70%;
+    }
+
+    .sobre-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-imagem img {
+        max-width: 280px;
+    }
+}
+
+
+@media (min-width: 551px) and (max-width: 1100px) {
+    .sobre-container {
+        flex-direction: column;
+    }
+
+    .sobre-imagem img {
+        max-width: 350px;
+    }
+}

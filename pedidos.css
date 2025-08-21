@@ -1,0 +1,270 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #e63946, #f1a208);
+    padding: 1rem 2rem;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.cabecalho .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cabecalho .logo img {
+    width: 60px;
+    height: 60px;
+}
+
+.busca {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin: 0 1rem;
+}
+
+.busca input {
+    width: 100%;
+    max-width: 300px;
+    padding: 0.5rem;
+    border: 2px solid #f1a208;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+}
+
+.busca button {
+    background: #e63946;
+    border: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.busca button:hover {
+    background: #1d3557;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: #1d3557;
+}
+
+
+.pedidos {
+    padding: 3rem 2rem;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.pedidos h2 {
+    font-size: 2rem;
+    color: #e63946;
+    margin-bottom: 1rem;
+}
+
+.pedidos p {
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+    color: #1d3557;
+}
+
+
+.tabela-pedidos {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 2rem;
+}
+
+.tabela-pedidos table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tabela-pedidos th,
+.tabela-pedidos td {
+    border: 2px solid #f1a208;
+    padding: 1rem;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.tabela-pedidos th {
+    background: #e63946;
+    color: white;
+}
+
+.tabela-pedidos tr:nth-child(even) {
+    background: #f1faee;
+}
+
+.tabela-pedidos td input {
+    width: 60px;
+    padding: 0.3rem;
+    border-radius: 6px;
+    border: 1px solid #f1a208;
+    text-align: center;
+}
+
+
+.tabela-pedidos td button {
+    background: #1d3557;
+    color: white;
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tabela-pedidos td button:hover {
+    background: #457b9d;
+}
+
+
+.resumo-pedido {
+    background: #f1faee;
+    padding: 1.5rem;
+    border: 2px solid #f1a208;
+    border-radius: 12px;
+    max-width: 400px;
+    margin: auto;
+    text-align: left;
+}
+
+.resumo-pedido p {
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.resumo-pedido .total {
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: #e63946;
+    margin-top: 0.5rem;
+}
+
+.resumo-pedido .finalizar {
+    display: block;
+    width: 100%;
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 0.8rem 1rem;
+    margin-top: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.resumo-pedido .finalizar:hover {
+    background: #f1a208;
+    color: #1d3557;
+}
+
+
+.rodape {
+    background: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+
+@media (max-width: 550px) {
+    .menu ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .busca {
+        width: 100%;
+        margin: 1rem 0;
+    }
+
+    .busca input {
+        max-width: 70%;
+    }
+
+    .tabela-pedidos table,
+    .tabela-pedidos thead,
+    .tabela-pedidos tbody,
+    .tabela-pedidos th,
+    .tabela-pedidos td,
+    .tabela-pedidos tr {
+        display: block;
+    }
+
+    .tabela-pedidos th {
+        display: none;
+    }
+
+    .tabela-pedidos td {
+        position: relative;
+        padding-left: 50%;
+        text-align: left;
+        margin-bottom: 0.5rem;
+    }
+
+    .tabela-pedidos td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        font-weight: bold;
+        color: #e63946;
+    }
+
+    .resumo-pedido {
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 551px) and (max-width: 1100px) {
+    .tabela-pedidos th,
+    .tabela-pedidos td {
+        font-size: 0.9rem;
+        padding: 0.6rem 0.8rem;
+    }
+}
+

@@ -1,0 +1,254 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #222;
+    line-height: 1.6;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #e63946, #f1a208);
+    padding: 1rem 2rem;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.cabecalho .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cabecalho .logo img {
+    width: 60px;
+    height: 60px;
+}
+
+.cabecalho h1 {
+    font-size: 1.8rem;
+}
+
+
+.busca {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin: 0 1rem;
+}
+
+.busca input {
+    width: 100%;
+    max-width: 300px;
+    padding: 0.5rem;
+    border: 2px solid #f1a208;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+}
+
+.busca button {
+    background: #e63946;
+    border: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.busca button:hover {
+    background: #1d3557;
+}
+
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #1d3557;
+}
+
+ 
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    background: #f1faee;
+    flex-wrap: wrap;
+}
+
+.banner-texto {
+    max-width: 500px;
+}
+
+.banner-texto h2 {
+    font-size: 2rem;
+    color: #e63946;
+}
+
+.banner-texto p {
+    margin: 1rem 0;
+    font-size: 1.1rem;
+}
+
+.btn-destaque {
+    background: #f1a208;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.btn-destaque:hover {
+    background: #e63946;
+}
+
+.banner-imagem img {
+    max-width: 400px;
+    border-radius: 12px;
+}
+
+
+.promocoes {
+    padding: 2rem;
+    text-align: center;
+}
+
+.promocoes h2 {
+    font-size: 2rem;
+    color: #1d3557;
+    margin-bottom: 2rem;
+}
+
+.grid-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+}
+
+.produto {
+    background: #fdfdfd;
+    border: 2px solid #f1a208;
+    border-radius: 12px;
+    padding: 1rem;
+    transition: transform 0.3s;
+}
+
+.produto:hover {
+    transform: scale(1.05);
+}
+
+.produto img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.produto h3 {
+    margin: 0.8rem 0;
+    color: #e63946;
+}
+
+.produto button {
+    background: #1d3557;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.produto button:hover {
+    background: #457b9d;
+}
+
+
+.novidades {
+    text-align: center;
+    padding: 2rem;
+    background: #f1faee;
+}
+
+.novidades h2 {
+    font-size: 2rem;
+    color: #e63946;
+    margin-bottom: 1rem;
+}
+
+
+.rodape {
+    background: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+
+
+
+@media (max-width: 550px) {
+    .menu ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .banner-imagem img {
+        max-width: 280px;
+        margin-top: 1rem;
+    }
+
+    .busca {
+        width: 100%;
+        margin: 1rem 0;
+    }
+
+    .busca input {
+        max-width: 70%;
+    }
+}
+
+
+@media (min-width: 551px) and (max-width: 1100px) {
+    .banner-texto h2 {
+        font-size: 1.6rem;
+    }
+
+    .grid-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (min-width: 1101px) {
+    .grid-produtos {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NerdPiece - Contato</title>
+    <link rel="stylesheet" href="contato.css">
+</head>
+<body>
+ 
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="logo.png" alt="Logo NerdPiece">
+            <h1>NerdPiece</h1>
+        </div>
+
+        
+        <div class="busca">
+            <input type="text" placeholder="Buscar produtos...">
+            <button>🔍</button>
+        </div>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="quem somos.html">Quem Somos</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="contato.html" class="ativo">Contato</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+                <li><a href="pedidos.html">Pedidos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   
+    <main class="conteudo">
+        <section class="contato">
+            <h2>📬 Fale Conosco</h2>
+            <p>Tem alguma dúvida, sugestão ou parceria? Entre em contato conosco!</p>
+
+            <form class="form-contato" action="#" method="post">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem..." required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2025 NerdPiece - Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
